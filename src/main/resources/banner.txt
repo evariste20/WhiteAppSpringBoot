@@ -1,0 +1,20 @@
+ Oh no not again !
+     (")
+     \)/
+    _____
+    \___/
+
+                      Hello ground !!
+        .-------------'```'----....,,__                        _,
+       |                               `'`'`'`'-.,.__        .'(
+       |                                             `'--._.'   )
+       |                                                   `'-.<
+       \               .-'`'-.                            -.    `\
+        \               -.o_.     _                     _,-'`\    |
+         ``````''--.._.-=-._    .'  \            _,,--'`      `-._(
+           (^^^^^^^^`___    '-. |    \  __,,..--'                 `
+            `````````   `'--..___\    |`
+                                  `-.,'
+${application.title} ${application.version}
+PROFILE: ${spring.profiles.active}
+Powered by Spring Boot ${spring-boot.version}

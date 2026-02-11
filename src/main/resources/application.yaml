@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: Demo
+  banner:
+    location: classpath:banner.txt
+  profiles:
+    active : ${ACTIVE_PROFILE:dev }
+
+server:
+  port: 8080
+
+logging:
+  file:
+    name: logs/myapp.log
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    com.demo: DEBUG

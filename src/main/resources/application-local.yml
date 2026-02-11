@@ -1,0 +1,4 @@
+ACTIVE_PROFILE: local
+
+server:
+  port: 8080
